@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/editortoolbar.tsx","./src/components/landingpage.tsx","./src/components/pageeditor.tsx","./src/components/pdfeditor.tsx","./src/utils/canvastextsampler.ts","./src/utils/fontmapping.ts","./src/utils/pdfexporter.ts","./src/utils/pdftextextractor.ts"],"version":"6.0.3"}
